@@ -47,7 +47,7 @@ export function AboutSection() {
       ref={ref}
       id="about"
       aria-labelledby="about-title"
-      className="relative isolate grid min-h-[880px] place-items-center overflow-x-clip px-6 py-28 md:px-10 md:py-36"
+      className="relative isolate grid place-items-center overflow-x-clip px-5 py-16 md:min-h-[880px] md:px-10 md:py-36"
     >
       <CircuitBackdrop opacity={0.28} />
       {FLOAT_ICONS.map((icon) => (
@@ -55,68 +55,80 @@ export function AboutSection() {
       ))}
 
       <div className="relative z-10 w-full max-w-[860px]">
-        <h2 id="about-title" className="section-heading hero-heading mb-9">
+        <h2 id="about-title" className="section-heading hero-heading mb-6 md:mb-9">
           About me
         </h2>
 
-        <div className="rounded-[30px] border border-[#d4af37]/30 bg-gradient-to-br from-[#1d1719]/92 to-[#0e0c0e]/96 p-7 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur-xl sm:p-11">
-          <div className="space-y-5 text-[16px] leading-[1.7] text-[#e8e3dc] sm:text-[18px]">
-            {PROFILE.aboutParagraphs.map((p) => (
-              <p key={p.slice(0, 26)}>{p}</p>
-            ))}
+        <div className="rounded-[24px] border border-[#d4af37]/30 bg-gradient-to-br from-[#1d1719]/92 to-[#0e0c0e]/96 p-5 shadow-[0_24px_70px_rgba(0,0,0,0.45)] backdrop-blur-xl sm:rounded-[30px] sm:p-11">
+          <div className="space-y-4 text-[14.5px] leading-[1.62] text-[#e8e3dc] md:space-y-5 md:text-[18px] md:leading-[1.7]">
+            <p>{PROFILE.aboutParagraphs[0]}</p>
+            <div className="hidden space-y-5 md:block">
+              {PROFILE.aboutParagraphs.slice(1).map((p) => (
+                <p key={p.slice(0, 26)}>{p}</p>
+              ))}
+            </div>
+            <details className="group md:hidden">
+              <summary className="cursor-pointer list-none font-mono text-xs uppercase tracking-[0.1em] text-[#f2d06b]">
+                <span className="group-open:hidden">Read full story +</span>
+                <span className="hidden group-open:inline">Show less −</span>
+              </summary>
+              <div className="mt-3 space-y-3">
+                {PROFILE.aboutParagraphs.slice(1).map((p) => (
+                  <p key={p.slice(0, 26)}>{p}</p>
+                ))}
+              </div>
+            </details>
           </div>
 
-          <div className="mt-7 flex flex-wrap gap-2 border-t border-white/10 pt-5">
+          <div className="mt-5 flex flex-wrap gap-1.5 border-t border-white/10 pt-4 md:mt-7 md:gap-2 md:pt-5">
             {PROFILE.interests.map((tag) => (
               <span
                 key={tag}
-                className="rounded-full border border-[#c81e32]/45 bg-[#c81e32]/14 px-3.5 py-1 font-mono text-[11px] text-[#f8e6e8]"
+                className="rounded-full border border-[#c81e32]/45 bg-[#c81e32]/14 px-2.5 py-0.5 font-mono text-[10px] text-[#f8e6e8] md:px-3.5 md:py-1 md:text-[11px]"
               >
                 {tag}
               </span>
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-2.5 md:mt-8 md:gap-3">
             <a href={`mailto:${PROFILE.email}`} className="cta-pill">
               Contact Me <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
             <a href={PROFILE.links.github} target="_blank" rel="noopener noreferrer" className="github-pill">
-              GitHub &amp; Open Source
+              GitHub &amp; OSS
             </a>
           </div>
         </div>
 
         {/* Compact Education & Leadership Row */}
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
-          <article className="rounded-3xl border border-white/12 bg-[#141114]/90 p-6">
-            <div className="mb-4 flex items-center gap-3">
+        <div className="mt-5 grid gap-4 md:mt-8 md:grid-cols-2 md:gap-5">
+          <article className="rounded-2xl border border-white/12 bg-[#141114]/90 p-5 md:rounded-3xl md:p-6">
+            <div className="mb-3 flex items-center gap-2.5 md:mb-4 md:gap-3">
               <GraduationCap className="h-5 w-5 text-[#f2d06b]" aria-hidden="true" />
-              <h3 className="text-lg font-semibold uppercase tracking-[0.06em] text-white">Education</h3>
+              <h3 className="text-base font-semibold uppercase tracking-[0.06em] text-white md:text-lg">Education</h3>
             </div>
-            <div className="space-y-4">
+            <div className="space-y-3 md:space-y-4">
               {EDUCATION.map((ed) => (
-                <div key={ed.institution} className="border-l-2 border-[#d4af37] pl-4">
-                  <p className="font-semibold text-white">{ed.institution}</p>
-                  <p className="text-sm text-[#e8e3dc]">{ed.degree}</p>
-                  <p className="font-mono text-xs text-[#f2d06b]">{ed.score} · {ed.period}</p>
-                  <p className="mt-1 text-xs text-[#b5ada4]">{ed.details}</p>
+                <div key={ed.institution} className="border-l-2 border-[#d4af37] pl-3.5">
+                  <p className="text-sm font-semibold text-white md:text-base">{ed.institution}</p>
+                  <p className="text-xs text-[#e8e3dc] md:text-sm">{ed.degree}</p>
+                  <p className="font-mono text-[11px] text-[#f2d06b] md:text-xs">{ed.score} · {ed.period}</p>
                 </div>
               ))}
             </div>
           </article>
 
-          <article className="rounded-3xl border border-white/12 bg-[#141114]/90 p-6">
-            <div className="mb-4 flex items-center gap-3">
+          <article className="rounded-2xl border border-white/12 bg-[#141114]/90 p-5 md:rounded-3xl md:p-6">
+            <div className="mb-3 flex items-center gap-2.5 md:mb-4 md:gap-3">
               <Users className="h-5 w-5 text-[#f05a68]" aria-hidden="true" />
-              <h3 className="text-lg font-semibold uppercase tracking-[0.06em] text-white">Leadership &amp; OSS</h3>
+              <h3 className="text-base font-semibold uppercase tracking-[0.06em] text-white md:text-lg">Leadership &amp; OSS</h3>
             </div>
-            <div className="space-y-3.5">
+            <div className="space-y-2.5 md:space-y-3.5">
               {LEADERSHIP.map((l) => (
-                <div key={l.role} className="border-l-2 border-[#c81e32] pl-4">
-                  <p className="text-sm font-semibold text-white">{l.role} <span className="font-normal text-[#f2d06b]">· {l.org}</span></p>
-                  <p className="font-mono text-[10px] uppercase tracking-[0.08em] text-[#b5ada4]">{l.period}</p>
-                  <p className="mt-0.5 text-xs text-[#cbc4bc]">{l.summary}</p>
+                <div key={l.role} className="border-l-2 border-[#c81e32] pl-3.5">
+                  <p className="text-xs font-semibold text-white md:text-sm">{l.role} <span className="font-normal text-[#f2d06b]">· {l.org}</span></p>
+                  <p className="font-mono text-[9.5px] uppercase tracking-[0.08em] text-[#b5ada4] md:text-[10px]">{l.period}</p>
                 </div>
               ))}
             </div>

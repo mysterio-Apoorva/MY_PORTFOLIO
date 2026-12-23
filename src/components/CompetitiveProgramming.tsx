@@ -40,20 +40,20 @@ export function CompetitiveProgramming({ stats, isLive }: { stats: LiveStats; is
   const hardArc = (hard / total) * circ;
 
   return (
-    <section id="cp" aria-labelledby="cp-title" className="relative isolate overflow-x-clip px-6 py-24 md:px-10 md:py-32">
+    <section id="cp" aria-labelledby="cp-title" className="relative isolate overflow-x-clip px-5 py-14 md:px-10 md:py-32">
       <CircuitBackdrop opacity={0.3} />
 
       <div className="mx-auto max-w-[1380px]">
         <h2 id="cp-title" className="section-heading hero-heading">
           CP &amp; DSA
         </h2>
-        <p className="mx-auto mb-12 mt-4 text-center font-mono text-xs uppercase tracking-[0.14em] text-[#f2d06b]">
+        <p className="mx-auto mb-8 mt-3 text-center font-mono text-[10px] uppercase tracking-[0.12em] text-[#f2d06b] md:mb-12 md:mt-4 md:text-xs md:tracking-[0.14em]">
           {isLive ? 'Live API Data' : 'Verified Snapshot'} · LeetCode &amp; Codeforces
         </p>
 
-        <div className="grid gap-6 lg:grid-cols-2">
+        <div className="grid gap-4 md:gap-6 lg:grid-cols-2">
           {/* LeetCode */}
-          <article className="rounded-[30px] border border-[#d4af37]/38 bg-gradient-to-br from-[#1b1610] to-[#0f0d0f] p-7">
+          <article className="rounded-[24px] border border-[#d4af37]/38 bg-gradient-to-br from-[#1b1610] to-[#0f0d0f] p-5 md:rounded-[30px] md:p-7">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.12em] text-[#f2d06b]">LeetCode · Apoorva_Kumar_Jha</p>
@@ -130,7 +130,7 @@ export function CompetitiveProgramming({ stats, isLive }: { stats: LiveStats; is
           </article>
 
           {/* Codeforces */}
-          <article className="rounded-[30px] border border-[#c81e32]/45 bg-gradient-to-br from-[#1b1114] to-[#0f0d0f] p-7">
+          <article className="rounded-[24px] border border-[#c81e32]/45 bg-gradient-to-br from-[#1b1114] to-[#0f0d0f] p-5 md:rounded-[30px] md:p-7">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
                 <p className="font-mono text-xs uppercase tracking-[0.12em] text-[#f05a68]">Codeforces · apoorvajha1209</p>

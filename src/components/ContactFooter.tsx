@@ -45,22 +45,23 @@ export function ContactFooter({ copied, onCopyEmail }: { copied: boolean; onCopy
   };
 
   return (
-    <footer id="contact" className="relative isolate overflow-x-clip border-t border-white/15 px-6 pb-8 pt-28 text-center md:px-10 md:pt-36">
+    <footer id="contact" className="relative isolate overflow-x-clip border-t border-white/15 px-5 pb-8 pt-16 text-center md:px-10 md:pt-36">
       <CircuitBackdrop opacity={0.4} />
 
-      <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#f2d06b]">
+      <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-[#f2d06b] md:text-xs md:tracking-[0.16em]">
         Have an idea in mind?
       </p>
-      <h2 className="hero-heading mt-4 text-[clamp(56px,12.5vw,180px)] font-black uppercase leading-[0.95] tracking-[-0.05em]">
+      <h2 className="hero-heading mt-3 text-[clamp(44px,12.5vw,180px)] font-black uppercase leading-[0.95] tracking-[-0.05em] md:mt-4">
         Let&rsquo;s build.
       </h2>
 
-      <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+      <div className="mt-6 flex flex-wrap items-center justify-center gap-3 md:mt-8 md:gap-4">
         <a
           href={`mailto:${PROFILE.email}`}
-          className="inline-flex items-center gap-3 border-b border-[#d4af37]/60 pb-1.5 text-[clamp(18px,2.2vw,28px)] font-light text-[#f8f6f2] transition hover:text-[#f2d06b]"
+          className="inline-flex max-w-full items-center gap-2 border-b border-[#d4af37]/60 pb-1 text-[clamp(14px,4vw,28px)] font-light text-[#f8f6f2] transition hover:text-[#f2d06b]"
         >
-          {PROFILE.email} <ArrowUpRight className="h-6 w-6" aria-hidden="true" />
+          <span className="truncate">{PROFILE.email}</span>
+          <ArrowUpRight className="h-5 w-5 shrink-0 md:h-6 md:w-6" aria-hidden="true" />
         </a>
         <button
           type="button"
@@ -98,7 +99,7 @@ export function ContactFooter({ copied, onCopyEmail }: { copied: boolean; onCopy
         </form>
       )}
 
-      <div className="mx-auto mt-28 flex max-w-[1440px] flex-wrap items-center justify-between gap-5 border-t border-white/15 pt-6 font-mono text-xs text-[#b5ada4]">
+      <div className="mx-auto mt-14 flex max-w-[1440px] flex-wrap items-center justify-center gap-4 border-t border-white/15 pt-5 font-mono text-[11px] text-[#b5ada4] md:mt-28 md:justify-between md:gap-5 md:pt-6 md:text-xs">
         <span>&copy; {new Date().getFullYear()} {PROFILE.fullName}</span>
         <div className="flex flex-wrap items-center gap-6">
           <a href={PROFILE.links.github} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-[#f2d06b]">

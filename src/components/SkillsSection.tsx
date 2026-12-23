@@ -50,7 +50,7 @@ export function SkillsSection() {
     <section
       id="skills"
       aria-labelledby="skills-title"
-      className="relative isolate rounded-t-[44px] bg-[#f8f6f2] px-6 pb-32 pt-24 text-[#141214] sm:rounded-t-[60px] md:px-10 md:pb-44 md:pt-32"
+      className="relative isolate rounded-t-[36px] bg-[#f8f6f2] px-5 pb-20 pt-14 text-[#141214] sm:rounded-t-[60px] md:px-10 md:pb-44 md:pt-32"
     >
       <h2 id="skills-title" className="section-heading text-[#141214]">
         Skills
@@ -64,7 +64,7 @@ export function SkillsSection() {
       </div>
 
       {/* Mobile accessible accordion */}
-      <div className="mx-auto mt-10 max-w-xl overflow-hidden rounded-[24px] border border-[#141214]/12 bg-white shadow-sm md:hidden">
+      <div className="mx-auto mt-7 max-w-xl overflow-hidden rounded-[22px] border border-[#141214]/12 bg-white shadow-sm md:hidden">
         {SKILLS.map((skill, idx) => {
           const isOpen = openIdx === idx;
           return (
@@ -75,19 +75,19 @@ export function SkillsSection() {
                   aria-expanded={isOpen}
                   aria-controls={`skill-m-${idx}`}
                   onClick={() => setOpenIdx(isOpen ? null : idx)}
-                  className="grid min-h-[72px] w-full grid-cols-[32px_1fr_20px] items-center gap-3 px-5 text-left"
+                  className="grid min-h-[58px] w-full grid-cols-[28px_1fr_18px] items-center gap-3 px-4 text-left"
                   style={{ backgroundColor: isOpen ? 'rgba(212,175,55,0.1)' : 'transparent' }}
                 >
                   <span className="font-mono text-xs font-semibold text-[#6b6560]">0{idx + 1}</span>
-                  <span className="text-lg font-semibold uppercase" style={{ color: skill.accent }}>
+                  <span className="text-[15px] font-semibold uppercase" style={{ color: skill.accent }}>
                     {skill.name}
                   </span>
                   {isOpen ? <Minus className="h-4 w-4" aria-hidden="true" /> : <Plus className="h-4 w-4" aria-hidden="true" />}
                 </button>
               </h3>
               {isOpen && (
-                <div id={`skill-m-${idx}`} className="px-5 pb-5 pl-[56px]">
-                  <p className="text-sm font-light leading-relaxed text-[#3a3638]">{skill.description}</p>
+                <div id={`skill-m-${idx}`} className="px-4 pb-4 pl-[48px]">
+                  <p className="text-[13px] font-light leading-relaxed text-[#3a3638]">{skill.description}</p>
                 </div>
               )}
             </article>

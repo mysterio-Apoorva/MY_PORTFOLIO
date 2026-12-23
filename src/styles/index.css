@@ -60,7 +60,7 @@
 .section-heading {
   text-align: center;
   text-transform: uppercase;
-  font-size: clamp(54px, 11vw, 148px);
+  font-size: clamp(42px, 11.2vw, 148px);
   letter-spacing: -0.045em;
   font-weight: 900;
   line-height: 0.94;
@@ -236,9 +236,27 @@ html[data-page-hidden='true'] .about-idle {
 }
 @media (max-width: 767px) {
   .cert-tile {
-    flex: 0 0 285px;
-    width: 285px;
-    height: 190px;
+    flex: 0 0 248px;
+    width: 248px;
+    height: 164px;
+    border-radius: 14px;
+    padding: 4px;
+  }
+  .cert-tile img {
+    border-radius: 10px;
+  }
+  .cta-pill,
+  .cta-gold,
+  .github-pill {
+    min-height: 42px;
+    padding: 0 18px;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+  }
+  .project-slot {
+    position: relative;
+    top: auto;
+    padding-bottom: 0;
   }
 }
 
