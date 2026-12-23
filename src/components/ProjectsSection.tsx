@@ -95,7 +95,7 @@ export function ProjectsSection() {
             const i = Math.round(el.scrollLeft / Math.max(1, el.clientWidth + 12));
             setActiveIdx(Math.max(0, Math.min(FEATURED_PROJECTS.length - 1, i)));
           }}
-          className="cert-viewport flex snap-x snap-mandatory gap-3 pb-2"
+          className="cert-viewport flex snap-x snap-mandatory scroll-px-0 gap-3 pb-2"
         >
           {FEATURED_PROJECTS.map((proj) => (
             <article

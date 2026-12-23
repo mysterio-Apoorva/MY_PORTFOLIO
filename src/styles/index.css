@@ -206,6 +206,7 @@ html[data-page-hidden='true'] .about-idle {
   overscroll-behavior-x: contain;
   scrollbar-width: none;
   overflow-x: auto;
+  scroll-padding-inline: 20px;
 }
 .cert-viewport::-webkit-scrollbar {
   display: none;
@@ -236,9 +237,10 @@ html[data-page-hidden='true'] .about-idle {
 }
 @media (max-width: 767px) {
   .cert-tile {
-    flex: 0 0 248px;
-    width: 248px;
-    height: 164px;
+    flex: 0 0 min(78vw, 290px);
+    width: min(78vw, 290px);
+    height: auto;
+    aspect-ratio: 16 / 10;
     border-radius: 14px;
     padding: 4px;
   }
@@ -277,12 +279,17 @@ dialog.cert-dialog {
   max-width: none;
   height: 100dvh;
   max-height: none;
-  padding: 20px;
+  padding: 12px;
   margin: 0;
   background: transparent;
   border: 0;
   color: #f8f6f2;
   overflow-y: auto;
+}
+@media (min-width: 640px) {
+  dialog.cert-dialog {
+    padding: 20px;
+  }
 }
 dialog.cert-dialog[open] {
   display: grid;
