@@ -1,0 +1,293 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0c;
+  --surface: #141214;
+  --white: #f8f6f2;
+  --silver: #e8e3dc;
+  --muted: #b5ada4; /* >= 8:1 on #0a0a0c */
+  --gold: #d4af37;
+  --gold-bright: #f2d06b;
+  --red: #c81e32;
+  --red-bright: #f05a68;
+  --type-scale: 0.92;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 28px;
+    background: var(--bg);
+    color: var(--silver);
+    font-family: 'Kanit', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--silver);
+    min-width: 320px;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: var(--red);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--gold-bright);
+    outline-offset: 5px;
+  }
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Signature metallic white-to-gold gradient heading from Anurag's structural aesthetic */
+.hero-heading {
+  background: linear-gradient(180deg, #9a948c 0%, #f8f6f2 58%, #f2d06b 100%);
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.section-heading {
+  text-align: center;
+  text-transform: uppercase;
+  font-size: clamp(54px, 11vw, 148px);
+  letter-spacing: -0.045em;
+  font-weight: 900;
+  line-height: 0.94;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 120;
+  background: var(--gold-bright);
+  color: #0a0a0c;
+  border-radius: 999px;
+  padding: 12px 24px;
+  font-weight: 600;
+  transform: translateY(-180%);
+}
+.skip-link:focus {
+  transform: none;
+}
+
+/* Pill buttons — Imperial Gold / Crimson / Obsidian Glass */
+.cta-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 0 30px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 600;
+  font-size: 12.5px;
+  white-space: nowrap;
+  color: #ffffff;
+  background: linear-gradient(135deg, #c81e32 0%, #8e1120 55%, #b88a1e 100%);
+  border: 1px solid rgba(242, 208, 107, 0.45);
+  box-shadow: 0 10px 30px rgba(200, 30, 50, 0.32), inset 0 1px rgba(255, 255, 255, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+.cta-pill:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(212, 175, 55, 0.36);
+  filter: brightness(1.07);
+}
+
+.cta-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 24px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  font-size: 12px;
+  white-space: nowrap;
+  color: #0a0a0c;
+  background: linear-gradient(135deg, #f8e29a 0%, #d4af37 100%);
+  box-shadow: 0 8px 26px rgba(212, 175, 55, 0.28);
+  transition: transform 0.22s ease, filter 0.22s ease;
+}
+.cta-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+}
+
+.github-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 0 22px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 500;
+  font-size: 12px;
+  white-space: nowrap;
+  color: #f8f6f2;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.github-pill:hover {
+  background: rgba(212, 175, 55, 0.14);
+  border-color: rgba(242, 208, 107, 0.65);
+  transform: translateY(-2px);
+}
+
+/* Circuit backdrop */
+.trace-pulse {
+  stroke-dasharray: 6 94;
+  animation: trace-flow var(--trace-duration, 12s) linear infinite;
+  animation-delay: var(--trace-delay, 0s);
+  animation-play-state: paused;
+}
+.backdrop-active .trace-pulse {
+  animation-play-state: running;
+}
+html[data-scrolling='true'] .trace-pulse,
+html[data-page-hidden='true'] .trace-pulse,
+html[data-scrolling='true'] .about-idle,
+html[data-page-hidden='true'] .about-idle {
+  animation-play-state: paused !important;
+}
+@keyframes trace-flow {
+  to {
+    stroke-dashoffset: -100px;
+  }
+}
+
+.about-idle {
+  animation: object-float 8s ease-in-out infinite;
+}
+@keyframes object-float {
+  0%,
+  100% {
+    transform: translateY(4px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+/* Avatar seamless fade (just like Anurag's bottom-anchored cutout!) */
+.hero-avatar-blend {
+  mask-image: radial-gradient(ellipse 64% 72% at 50% 42%, #000 54%, rgba(0, 0, 0, 0.72) 72%, transparent 98%);
+  -webkit-mask-image: radial-gradient(ellipse 64% 72% at 50% 42%, #000 54%, rgba(0, 0, 0, 0.72) 72%, transparent 98%);
+}
+
+.studio-blend {
+  mask-image: radial-gradient(circle at 50% 48%, #000 52%, rgba(0, 0, 0, 0.8) 70%, transparent 95%);
+  -webkit-mask-image: radial-gradient(circle at 50% 48%, #000 52%, rgba(0, 0, 0, 0.8) 70%, transparent 95%);
+}
+
+/* 2-row Certificates marquee */
+.cert-viewport {
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  overflow-x: auto;
+}
+.cert-viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.cert-tile {
+  flex: 0 0 380px;
+  width: 380px;
+  height: 250px;
+  border-radius: 18px;
+  padding: 5px;
+  border: 2px solid var(--cert-accent, #d4af37);
+  background: color-mix(in srgb, var(--cert-accent, #d4af37) 14%, #141214);
+  cursor: zoom-in;
+  overflow: hidden;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+.cert-tile:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.06);
+}
+.cert-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #f8f6f2;
+  border-radius: 12px;
+}
+@media (max-width: 767px) {
+  .cert-tile {
+    flex: 0 0 285px;
+    width: 285px;
+    height: 190px;
+  }
+}
+
+/* Sticky project cards matching Anurag's exact deck stacking */
+.project-slot {
+  position: sticky;
+  top: calc(22px + var(--index, 0) * 16px);
+  z-index: var(--index, 0);
+  padding-bottom: 6vh;
+}
+.project-slot:has(:focus-visible) {
+  z-index: 30;
+}
+
+/* Native dialog lightbox */
+dialog.cert-dialog {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  padding: 20px;
+  margin: 0;
+  background: transparent;
+  border: 0;
+  color: #f8f6f2;
+  overflow-y: auto;
+}
+dialog.cert-dialog[open] {
+  display: grid;
+  place-items: center;
+}
+dialog.cert-dialog::backdrop {
+  background: rgba(8, 7, 8, 0.84);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .project-slot {
+    position: relative;
+    top: auto;
+  }
+}

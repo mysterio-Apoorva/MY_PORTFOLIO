@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <radialGradient id="s1" cx="25%" cy="30%" r="55%"><stop offset="0%" stop-color="#c81e32" stop-opacity="0.26"/><stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="s2" cx="80%" cy="75%" r="55%"><stop offset="0%" stop-color="#d4af37" stop-opacity="0.24"/><stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#0d0b0d"/>
+  <rect width="1200" height="760" fill="url(#s1)"/>
+  <rect width="1200" height="760" fill="url(#s2)"/>
+  <text x="64" y="84" fill="#e53e4f" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">SUKOON AI · MULTIMODAL FUSION ARCHITECTURE</text>
+  <text x="64" y="132" fill="#ffffff" font-family="Arial,sans-serif" font-size="40" font-weight="900">3 Signals · Hard Safety Overrides · Gemini</text>
+
+  <!-- 3 input signal cards -->
+  <g transform="translate(64,195)">
+    <rect width="330" height="145" rx="22" fill="#161316" stroke="#f8f6f2" stroke-opacity="0.22" stroke-width="2"/>
+    <text x="26" y="42" fill="#d4af37" font-family="monospace" font-size="14" font-weight="700">SIGNAL 01 · /api/sentiment</text>
+    <text x="26" y="78" fill="#ffffff" font-family="Arial,sans-serif" font-size="26" font-weight="800">Transformer NLP</text>
+    <text x="26" y="108" fill="#c7c1bd" font-family="Arial,sans-serif" font-size="15">7 classes: Anxiety, Depression,</text>
+    <text x="26" y="128" fill="#c7c1bd" font-family="Arial,sans-serif" font-size="15">Bipolar, Stress, Suicidal, Normal</text>
+  </g>
+  <g transform="translate(64,370)">
+    <rect width="330" height="145" rx="22" fill="#1b1214" stroke="#c81e32" stroke-width="2"/>
+    <text x="26" y="42" fill="#f05a68" font-family="monospace" font-size="14" font-weight="700">SIGNAL 02 · /api/voice</text>
+    <text x="26" y="78" fill="#ffffff" font-family="Arial,sans-serif" font-size="26" font-weight="800">CNN + BiLSTM</text>
+    <text x="26" y="108" fill="#d6c5c8" font-family="Arial,sans-serif" font-size="15">Keras + Attention over acoustic</text>
+    <text x="26" y="128" fill="#d6c5c8" font-family="Arial,sans-serif" font-size="15">features (RAVDESS emotions)</text>
+  </g>
+  <g transform="translate(64,545)">
+    <rect width="330" height="145" rx="22" fill="#1a1711" stroke="#d4af37" stroke-width="2"/>
+    <text x="26" y="42" fill="#f2d06b" font-family="monospace" font-size="14" font-weight="700">SIGNAL 03 · /api/questionnaire</text>
+    <text x="26" y="78" fill="#ffffff" font-family="Arial,sans-serif" font-size="26" font-weight="800">PHQ-9 Scoring</text>
+    <text x="26" y="108" fill="#d4ccb8" font-family="Arial,sans-serif" font-size="15">Clinically validated 9-item</text>
+    <text x="26" y="128" fill="#d4ccb8" font-family="Arial,sans-serif" font-size="15">severity baseline input</text>
+  </g>
+
+  <!-- Connector curves -->
+  <path d="M394 267 C455 267 455 442 508 442" stroke="#d4af37" stroke-width="3" fill="none"/>
+  <path d="M394 442 H508" stroke="#e53e4f" stroke-width="3"/>
+  <path d="M394 617 C455 617 455 442 508 442" stroke="#f8f6f2" stroke-opacity="0.7" stroke-width="3" fill="none"/>
+
+  <!-- Fusion Engine -->
+  <g transform="translate(508,295)">
+    <rect width="290" height="295" rx="28" fill="#161314" stroke="#d4af37" stroke-width="2.5"/>
+    <text x="30" y="54" fill="#d4af37" font-family="monospace" font-size="14" font-weight="700">FASTAPI · /api/final</text>
+    <text x="30" y="102" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="900">Fusion</text>
+    <text x="30" y="140" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="900">Engine</text>
+    <rect x="30" y="168" width="230" height="44" rx="12" fill="#c81e32" fill-opacity="0.22" stroke="#e53e4f"/>
+    <text x="145" y="196" text-anchor="middle" fill="#ff9ea8" font-family="monospace" font-size="13" font-weight="700">HARD SAFETY OVERRIDE</text>
+    <text x="30" y="246" fill="#d4cfc7" font-family="Arial,sans-serif" font-size="15">Outputs: Low / Medium / High</text>
+    <text x="30" y="268" fill="#9e9892" font-family="Arial,sans-serif" font-size="13">Non-diagnostic wellness triage</text>
+  </g>
+
+  <path d="M798 442 H852" stroke="#d4af37" stroke-width="3"/>
+  <polygon points="852,435 866,442 852,449" fill="#d4af37"/>
+
+  <!-- Gemini Companion -->
+  <g transform="translate(866,310)">
+    <rect width="270" height="265" rx="28" fill="#f8f6f2"/>
+    <text x="28" y="50" fill="#c81e32" font-family="monospace" font-size="14" font-weight="700">GEMINI API</text>
+    <text x="28" y="96" fill="#0a0a0c" font-family="Arial,sans-serif" font-size="30" font-weight="900">Supportive</text>
+    <text x="28" y="132" fill="#0a0a0c" font-family="Arial,sans-serif" font-size="30" font-weight="900">Companion</text>
+    <text x="28" y="176" fill="#3a3638" font-family="Arial,sans-serif" font-size="16">Turns structured risk</text>
+    <text x="28" y="200" fill="#3a3638" font-family="Arial,sans-serif" font-size="16">signals into empathetic</text>
+    <text x="28" y="224" fill="#3a3638" font-family="Arial,sans-serif" font-size="16">next-step guidance.</text>
+  </g>
+</svg>

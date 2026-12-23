@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <radialGradient id="st1" cx="25%" cy="75%" r="55%"><stop offset="0%" stop-color="#c81e32" stop-opacity="0.24"/><stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="st2" cx="85%" cy="20%" r="55%"><stop offset="0%" stop-color="#d4af37" stop-opacity="0.24"/><stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#0d0c0e"/>
+  <rect width="1200" height="760" fill="url(#st1)"/>
+  <rect width="1200" height="760" fill="url(#st2)"/>
+  <text x="64" y="84" fill="#d4af37" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">STUDYSORT AI · FILE-SEGREGATE PIPELINE</text>
+  <text x="64" y="132" fill="#ffffff" font-family="Arial,sans-serif" font-size="40" font-weight="900">100k-Char Lossless Chunking + Gemini</text>
+
+  <g transform="translate(64,210)">
+    <rect width="320" height="260" rx="24" fill="#171416" stroke="#f8f6f2" stroke-opacity="0.2" stroke-width="2"/>
+    <text x="28" y="48" fill="#e53e4f" font-family="monospace" font-size="14" font-weight="700">INPUT GUARDRAILS</text>
+    <text x="28" y="96" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="900">1,000 Pages</text>
+    <text x="28" y="134" fill="#c7c1bd" font-family="Arial,sans-serif" font-size="16">Files over 1M chars or 1,000</text>
+    <text x="28" y="158" fill="#c7c1bd" font-family="Arial,sans-serif" font-size="16">PDF pages are flagged explicitly</text>
+    <text x="28" y="182" fill="#c7c1bd" font-family="Arial,sans-serif" font-size="16">— never silently truncated.</text>
+    <rect x="28" y="206" width="210" height="32" rx="8" fill="#d4af37" fill-opacity="0.16"/>
+    <text x="42" y="227" fill="#f2d06b" font-family="monospace" font-size="13">Filenames = hints only</text>
+  </g>
+
+  <g transform="translate(440,210)">
+    <rect width="320" height="260" rx="24" fill="#1b1610" stroke="#d4af37" stroke-width="2"/>
+    <text x="28" y="48" fill="#d4af37" font-family="monospace" font-size="14" font-weight="700">SEMANTIC ENGINE</text>
+    <text x="28" y="96" fill="#ffffff" font-family="Arial,sans-serif" font-size="34" font-weight="900">100k Chunks</text>
+    <text x="28" y="134" fill="#d4ccb8" font-family="Arial,sans-serif" font-size="16">Gemini structured outputs</text>
+    <text x="28" y="158" fill="#d4ccb8" font-family="Arial,sans-serif" font-size="16">analyze every chunk and merge</text>
+    <text x="28" y="182" fill="#d4ccb8" font-family="Arial,sans-serif" font-size="16">minor topics losslessly.</text>
+    <rect x="28" y="206" width="205" height="32" rx="8" fill="#ffffff" fill-opacity="0.1"/>
+    <text x="42" y="227" fill="#ffffff" font-family="monospace" font-size="13">Inngest Async Jobs</text>
+  </g>
+
+  <g transform="translate(816,210)">
+    <rect width="320" height="260" rx="24" fill="#f8f6f2"/>
+    <text x="28" y="48" fill="#c81e32" font-family="monospace" font-size="14" font-weight="700">DUAL-MODE STORAGE</text>
+    <text x="28" y="96" fill="#0a0a0c" font-family="Arial,sans-serif" font-size="30" font-weight="900">Local or Cloud</text>
+    <text x="28" y="140" fill="#322e30" font-family="Arial,sans-serif" font-size="16">Local: SQLite + local disk</text>
+    <text x="28" y="166" fill="#322e30" font-family="Arial,sans-serif" font-size="16">(zero DB setup required)</text>
+    <text x="28" y="206" fill="#322e30" font-family="Arial,sans-serif" font-size="16">Cloud: PostgreSQL + Supabase S3</text>
+  </g>
+
+  <g transform="translate(64,520)">
+    <rect width="1072" height="140" rx="20" fill="#141214" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="34" y="48" fill="#d4af37" font-family="monospace" font-size="14">STACK &amp; RELIABILITY</text>
+    <text x="34" y="94" fill="#ffffff" font-family="Arial,sans-serif" font-size="26" font-weight="700">Next.js · TypeScript · Gemini Structured Output · Inngest · SQLite / Postgres</text>
+  </g>
+</svg>

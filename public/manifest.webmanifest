@@ -1,0 +1,16 @@
+{
+  "name": "Apoorva Kumar Jha — Portfolio",
+  "short_name": "Apoorva Jha",
+  "description": "Agentic AI, Full-Stack & Competitive Programming portfolio of Apoorva Kumar Jha (CSE @ DTU).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08090f",
+  "theme_color": "#08090f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

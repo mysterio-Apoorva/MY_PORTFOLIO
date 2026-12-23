@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <defs>
+    <radialGradient id="v1" cx="78%" cy="20%" r="55%"><stop offset="0%" stop-color="#d4af37" stop-opacity="0.28"/><stop offset="100%" stop-color="#0a0a0c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#0d0c0d"/>
+  <rect width="1200" height="760" fill="url(#v1)"/>
+  <text x="64" y="84" fill="#d4af37" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">VITARAK · PDS TRANSPARENCY PILOT</text>
+  <text x="64" y="132" fill="#ffffff" font-family="Arial,sans-serif" font-size="40" font-weight="900">Every Grain Accounted. Explainable Audits.</text>
+
+  <!-- Dashboard Preview Mock -->
+  <g transform="translate(64,185)">
+    <rect width="1072" height="515" rx="26" fill="#141315" stroke="#d4af37" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="28" y="28" width="1016" height="62" rx="14" fill="#1c191a"/>
+    <circle cx="62" cy="59" r="10" fill="#c81e32"/>
+    <circle cx="90" cy="59" r="10" fill="#d4af37"/>
+    <circle cx="118" cy="59" r="10" fill="#f8f6f2" fill-opacity="0.5"/>
+    <text x="150" y="65" fill="#e8e3dc" font-family="monospace" font-size="15">FastAPI · PostgreSQL · TinyFish Fetch &amp; Web Agent · Docker</text>
+
+    <!-- 3 KPI tiles -->
+    <g transform="translate(28,118)">
+      <rect width="320" height="122" rx="18" fill="#1b1817" stroke="#d4af37" stroke-opacity="0.4"/>
+      <text x="26" y="46" fill="#b8b1a8" font-family="monospace" font-size="13">SOURCED ALLOCATIONS</text>
+      <text x="26" y="92" fill="#f2d06b" font-family="Arial,sans-serif" font-size="44" font-weight="900">15 Records</text>
+    </g>
+    <g transform="translate(376,118)">
+      <rect width="320" height="122" rx="18" fill="#1b1817" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="26" y="46" fill="#b8b1a8" font-family="monospace" font-size="13">PIB ANNUAL / NFSA MONTHLY</text>
+      <text x="26" y="92" fill="#ffffff" font-family="Arial,sans-serif" font-size="44" font-weight="900">9  /  6</text>
+    </g>
+    <g transform="translate(724,118)">
+      <rect width="320" height="122" rx="18" fill="#1d1114" stroke="#c81e32" stroke-opacity="0.6"/>
+      <text x="26" y="46" fill="#e3a9ae" font-family="monospace" font-size="13">AUDIT GOVERNANCE</text>
+      <text x="26" y="90" fill="#f05a68" font-family="Arial,sans-serif" font-size="32" font-weight="900">Human-Reviewed</text>
+    </g>
+
+    <!-- Visual bar chart -->
+    <g transform="translate(28,270)">
+      <rect width="640" height="215" rx="18" fill="#100f11" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="26" y="38" fill="#d4af37" font-family="monospace" font-size="13">COMMODITY ALLOCATION EVIDENCE LEDGER</text>
+      <rect x="46" y="130" width="54" height="58" rx="6" fill="#d4af37"/>
+      <rect x="128" y="90" width="54" height="98" rx="6" fill="#f8f6f2" fill-opacity="0.85"/>
+      <rect x="210" y="110" width="54" height="78" rx="6" fill="#c81e32"/>
+      <rect x="292" y="72" width="54" height="116" rx="6" fill="#d4af37"/>
+      <rect x="374" y="102" width="54" height="86" rx="6" fill="#f8f6f2" fill-opacity="0.85"/>
+      <rect x="456" y="84" width="54" height="104" rx="6" fill="#c81e32"/>
+      <rect x="538" y="118" width="54" height="70" rx="6" fill="#d4af37"/>
+    </g>
+
+    <!-- Source adapters -->
+    <g transform="translate(696,270)">
+      <rect width="348" height="215" rx="18" fill="#100f11" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="24" y="38" fill="#f8f6f2" font-family="monospace" font-size="13">INGESTION ADAPTERS</text>
+      <rect x="24" y="58" width="300" height="40" rx="10" fill="#1b1817"/>
+      <text x="40" y="83" fill="#f2d06b" font-family="monospace" font-size="13">PIB Fetch Adapter · Verified</text>
+      <rect x="24" y="108" width="300" height="40" rx="10" fill="#1b1817"/>
+      <text x="40" y="133" fill="#ffffff" font-family="monospace" font-size="13">NFSA Web Agent · Queue</text>
+      <rect x="24" y="158" width="300" height="40" rx="10" fill="#1d1114"/>
+      <text x="40" y="183" fill="#f05a68" font-family="monospace" font-size="13">Citizen Complaints + CSV</text>
+    </g>
+  </g>
+</svg>
